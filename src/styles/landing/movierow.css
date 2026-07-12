@@ -1,0 +1,13 @@
+.movierowcontainer {
+    display: flex;              
+  gap: 30px;                  
+  overflow-x: auto;           
+  /* padding: 10px 0px;            */
+  margin-top: 20px;
+  scroll-behavior: smooth;
+  height: 350px;
+  /* overflow-y: hidden; */
+}
+.movierowcontainer::-webkit-scrollbar {
+  display: none;
+}

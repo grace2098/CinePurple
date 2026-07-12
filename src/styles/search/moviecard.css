@@ -1,0 +1,56 @@
+.moviecardcontainer {
+  /* width: 300px; */
+  height: 300px;
+  /* width: 200px; */
+  /* border: 2px solid red; */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+    position: relative;
+    
+}
+.moviecardcontainer:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+.moviecardcontainer img {
+  width: 100%;
+  height: 82%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.moviecardstar img {
+  width: 10px;
+  /* height: 20px; */
+  background: none;
+}
+.moviecardstar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  position: absolute;
+  background: none;
+  top: 10px;
+  right: 0;
+  z-index: 10;
+    color: #e2e2e2;
+     background-color: #090013b2;
+     font-size: 10px;
+     padding: 3px;
+     border-radius: 50px;
+}
+.moviecardrating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #b5b5b5;
+  font-size: 12px;
+}
+.moviecardetail {
+  color: #e2e2e2;
+  display: flex;
+  flex-direction: column;
+  /* gap: 5px; */
+  margin-top: 5px;
+}

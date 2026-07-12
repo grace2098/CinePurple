@@ -1,0 +1,30 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.detailscontainer {
+  background-color: #110919;
+  padding: 0px 80px;
+}
+.detailsnav {
+  padding: 10px 10px;
+}
+.detailsnav .navbarContainer {
+  background: none;
+}
+.synopsisandwhereto {
+  display: flex;
+  /* align-items: center; */
+  gap: 20px;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+@media (max-width: 700px) {
+  .detailscontainer {
+    background-color: #07000e;
+    padding: 0px 5px;
+  }
+  .synopsisandwhereto {
+    flex-direction: column;
+  }
+}

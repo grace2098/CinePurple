@@ -1,0 +1,21 @@
+*{
+    padding: 0;
+    margin: 0;
+     /* background-color: #07000e; */
+     /* border: 2px solid red; */
+}
+.searchnav{
+    /* padding: 10px 0px; */
+    width: 100%;
+}
+.searchContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* max-width: 100vw; */
+    width: 100%;
+    /* margin-left:4px ; */
+    /* border: 2px solid red; */
+     background-color: #07000e;
+}

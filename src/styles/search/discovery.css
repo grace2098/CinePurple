@@ -1,0 +1,26 @@
+.disc{
+    color: #b5b5b5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+
+}
+.disc h1{
+    color: #e8e8e8;
+}
+.discoverycontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    padding: 5px 25px;
+    /* border: 2px solid red; */
+    position: relative;
+    /* background-color: white; */
+    
+    
+}

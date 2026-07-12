@@ -1,0 +1,104 @@
+.footercontainer {
+  color: #b5b5b5;
+  display: flex;
+  background-color: #160027d0;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 60px 20px;
+  margin-top: 30px;
+}
+.brand {
+  width: 25%;
+  background: none;
+}
+.brand p {
+  /* width: 25% ; */
+  background: none;
+}
+.logo {
+  background: none;
+  margin-bottom: 10px;
+}
+.logo img {
+  background: none;
+}
+.logo h2 {
+  background: none;
+  font-style: italic;
+}
+.nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+
+}
+.nav li {
+  background: none;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.4s ease;
+  padding-bottom: 2px;
+   width: 70%;
+}
+.nav li:hover{
+  cursor: pointer;
+  /* text-decoration: underline; */
+   border-bottom: 2px solid #7f0df2;
+  
+}
+.nav h3 {
+  background: none;
+}
+.nav {
+  /* width: 25%; */
+  background: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.contact{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+    background: none;
+    justify-content: center;
+    align-items: center;
+}
+ .footercontacts{
+    display: flex;
+    background: none;
+    gap: 15px;
+  }
+.contact img{
+  width: 30px;
+  background: none;
+  cursor: pointer;
+}
+.contact h3,
+a {
+  /* width: 30px; */
+  text-decoration: none;
+  color: #b5b5b5;
+  background: none;
+}
+.copyright{
+  background: none;
+}
+@media(max-width:850px){
+  .footercontainer{
+    flex-direction: column;
+    width: 89%;
+    align-items: start;
+    gap: 30px;
+    /* padding: 50px 20px; */
+  }
+  .brand{
+    width: 90%;
+  }
+  .contact{
+    align-items: start;
+  }
+ 
+}

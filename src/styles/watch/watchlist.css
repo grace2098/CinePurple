@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.watchingnav{
+    padding: 10px 0px;
+    /* padding-left: 10px; */
+    width: 100%;
+}
+.watchlistcontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}

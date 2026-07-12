@@ -1,0 +1,14 @@
+.trendcontainer{
+    padding: 15px 19px;
+    margin-top: 25px;
+}
+.trendname{
+    color: #e2e2e2;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 5px;
+}
+.trendname img{
+    width: 25px;
+}

@@ -1,0 +1,50 @@
+.watch {
+  color: #cecece;
+  display: flex;
+  align-items: center;
+  padding: 8px 20px;
+  gap: 4px;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  background-color: #7f0df2;
+  border: none;
+  border-radius: 50px;
+  transition: transform 0.3s ease;
+}
+.watch img {
+  background: none;
+}
+.add {
+  color: #cecece;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 4px;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  background-color: #7c778185;
+  border: none;
+  border-radius: 50px;
+  transition: transform 0.3s ease;
+}
+.watch:hover {
+  cursor: pointer;
+  transform: scale(1.06);
+}
+.add:hover {
+  cursor: pointer;
+  transform: scale(1.06);
+}
+.add img {
+  width: 15px;
+  background: none;
+}
+.buttonContainer {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 10px 0px;
+   background: none;
+   margin-right: 3px;
+   
+}

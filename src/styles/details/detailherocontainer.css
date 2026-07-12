@@ -1,0 +1,50 @@
+.detailherocontainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  /* margin-left: 5px; */
+  align-items: center;
+  height: 82vh;
+  width: 100%;
+  padding: 15px 0px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  /* border: 2px solid red; */
+  position: relative;
+}
+.detailheroimg {
+  width: 100%;
+  height: 94%;
+  position: relative;
+  /* border: 2px solid blue; */
+}
+.overviewdets {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.872) 100%
+  );
+  z-index: 2;
+   border-radius: 50px;
+}
+.detailherocontainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* border: 2px solid red; */
+  border-radius: 50px;
+}
+@media (max-width:700px){
+  .detailheroimg {
+  width: 95%;
+  height: 100%;
+  }
+  .detailherocontainer{
+    height: 70vh;
+  }
+}

@@ -1,0 +1,25 @@
+.layoutcontainer{
+     position: relative;
+  height: 92vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.872) 100%
+  );
+  z-index: 2;
+}
+.layoutcontainer img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    
+}

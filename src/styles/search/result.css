@@ -1,0 +1,22 @@
+.resultgridcontainer {
+    display: grid;              
+       grid-template-columns: repeat(5, 1fr); 
+       justify-content: center;
+       align-items: center;       
+       width: 100%;    
+       gap: 25px;
+  /* padding: 10px 0px;            */
+  margin-top: 20px;
+
+  /* overflow-y: hidden; */
+}
+@media (min-width: 690px) and (max-width: 1035px){
+    .resultgridcontainer{
+         grid-template-columns: repeat(3, 1fr);   
+    }
+}
+@media  (max-width: 685px){
+    .resultgridcontainer{
+         grid-template-columns: repeat(1, 1fr);   
+    }
+}

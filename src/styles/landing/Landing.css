@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+     
+}
+.landingnav{
+    /* padding: 10px 0px; */
+    width: 100%;
+}
+
+.landingcontainer{
+    width: 100%;
+    /* border: 2px solid red; */
+    padding: 0;
+     /* margin-left:4px ; */
+      background-color: #07000e;
+}

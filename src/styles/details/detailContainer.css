@@ -1,0 +1,20 @@
+.containerdetail{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    position: relative;
+    /* border: 2px solid red; */
+}
+.absolute{
+ position: absolute;
+ bottom: 50px;
+ left: 10%;
+ z-index: 200;
+ background: none;
+}
+@media (max-width:700px){
+    .absolute{
+        bottom: 20px;
+    }
+}

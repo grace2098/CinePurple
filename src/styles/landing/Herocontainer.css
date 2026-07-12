@@ -1,0 +1,12 @@
+.totalherocontainer{
+    position: relative;
+      height: 90vh;
+      /* padding-top: 10px; */
+}
+.totalcontent{
+    position: absolute;
+     bottom: 0;
+     left: 20px; 
+  background: none;
+  z-index: 200;
+}

@@ -10,7 +10,7 @@ const Navbar = ({ links, showSignup, showSearch }) => {
     <div className="navbarContainer">
       <div className="logo">
         <img src={logoimg} />
-        <h2>CinePurple</h2>
+        <h2>CINESCOUT</h2>
       </div>
       <ul className="navbarextra">
         {links.map((link, i) => (
@@ -28,7 +28,7 @@ const Navbar = ({ links, showSignup, showSearch }) => {
           <img src={userimg} alt="" />
         </button>
       </div>
-            <div className="mobile-nav">
+      <div className="mobile-nav">
         <div
           className={`hamburger ${open ? "open" : ""}`}
           onClick={() => setOpen(!open)}
@@ -41,8 +41,17 @@ const Navbar = ({ links, showSignup, showSearch }) => {
         {open && (
           <ul className="mobile-menu">
             {links.map((link, i) => (
-          <li key={i}>{link}</li>
-        ))}
+              <li key={i}>{link}</li>
+            ))}
+            {showSearch && (
+              <button className="mobilenavbarSearch">Search</button>
+            )}
+            {showSignup && (
+              <button className="mobilenavbarSignup">Sign Up</button>
+            )}
+            <button className="mobileUser">
+              <img src={userimg} alt="" />
+            </button>
           </ul>
         )}
       </div>

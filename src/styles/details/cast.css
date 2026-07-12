@@ -1,0 +1,21 @@
+.castcontainer{
+    /* border: 2px solid red; */
+    width: 10%;
+    height: 100%;
+    padding: 0px 20px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+    justify-content: space-evenly;
+     font-size: 14px;
+}
+.castimg{
+    width: 100%;
+    height: 60%;
+    /* background-color: white; */
+     /* border: 2px solid red; */
+}
+.castimg img{
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,40 @@
+.cardContainer {
+  /* width: 300px; */
+  height: 330px;
+  /* border: 2px solid red; */
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.cardContainer:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+.cardContainer img {
+  width: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.cardstar img {
+  width: 15px;
+  /* height: 20px; */
+  background: none;
+}
+.cardstar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cardrating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #b5b5b5;
+}
+.carddetail {
+  color: #e2e2e2;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 10px;
+}

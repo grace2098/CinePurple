@@ -1,0 +1,48 @@
+.contentcontainer{
+    color: #cecece;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    background: none;
+    
+}
+.contentname span{
+    color: #7f0df2;
+}
+.contentname {
+    display: flex;
+    width: 335px;
+     font-size: 1.2rem;
+     gap: 0px;
+     position: relative;
+     /* border: 2px solid red; */
+     padding: 10px 2px;
+      background: none;
+    
+}
+.contentsynopsis{
+    background: none;
+}
+.contentname h1{
+     background: none;
+}
+.contentname h1 span{
+     background: none;
+}
+.star{
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    position: absolute;
+    right: 10px;
+    bottom: 16px;
+     background: none;
+    
+}
+.star img{
+    width: 20px;
+    height: 20px;
+     background: none;
+}
